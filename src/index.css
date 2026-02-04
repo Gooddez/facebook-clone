@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+    /* Main Backgrounds */
+    --color-fb-bg-main: #18191a; /* The deepest background */
+    --color-fb-bg-card: #242526; /* Posts, Modals, and Cards */
+    --color-fb-bg-hover: #3a3b3c; /* Hover states on buttons/links */
+
+    /* Text Colors */
+    --color-fb-text-primary: #e4e6eb; /* Main headers and post text */
+    --color-fb-text-secondary: #b0b3b8; /* Timestamps and sub-headers */
+
+    /* Branding & Interaction */
+    --color-fb-blue: #2d88ff; /* The "New" Facebook Blue */
+    --color-fb-divider: #393a3b; /* Thin lines between sections */
+    --color-fb-input: #3a3b3c; /* Search bars and inputs */
+}
+
+/* Apply it to your body */
+@layer base {
+    body {
+        @apply bg-fb-bg-main text-fb-text-primary;
+    }
+}
